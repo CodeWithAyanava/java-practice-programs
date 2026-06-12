@@ -1,4 +1,4 @@
-package Hierarchical_Inheritance;
+package Inheritance.Hierarchical_Inheritance;
 
 class Animal{
     public void eat(){

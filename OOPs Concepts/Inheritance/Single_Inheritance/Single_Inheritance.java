@@ -1,4 +1,4 @@
-package Single_Inheritance;
+package Inheritance.Single_Inheritance;
 
 class Animal{                                     //Parent/ Base/ Super Class
     public void eat(){

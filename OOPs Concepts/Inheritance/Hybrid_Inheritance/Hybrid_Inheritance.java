@@ -1,4 +1,4 @@
-package Hybrid_Inheritance;
+package Inheritance.Hybrid_Inheritance;
 
 class Animal {
     public void eat(){

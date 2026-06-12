@@ -1,4 +1,4 @@
-package Multilevel_Inheritance;
+package Inheritance.Multilevel_Inheritance;
 
 class Animal{
     public void eat(){
